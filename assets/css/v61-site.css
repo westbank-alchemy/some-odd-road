@@ -252,7 +252,7 @@
 
 /* Enlarged story country label */
 .sor-story-country {
-  font-size: 1.32rem;
+  font-size: 1.65rem;
 }
 
 @media (max-width: 600px) {
@@ -728,7 +728,7 @@
 
 .mast-title .odd-road-overlay {
   position: absolute;
-  width: 50%;
+  width: 52.5%;
   height: auto;
   max-width: none;
   left: 50%;
@@ -754,7 +754,7 @@
 
 .sor-compact-odd .odd-road-overlay {
   position: absolute;
-  width: 47%;
+  width: 49.5%;
   height: auto;
   max-width: none;
   left: 50%;
