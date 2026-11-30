@@ -284,7 +284,7 @@
 /* Model A: compact interior header, currently About only */
 .sor-top-nav.sor-top-nav-interior {
   margin: 0;
-  padding: 1rem 0 0.9rem;
+  padding: 0.65rem 0 0.9rem;
   border-bottom: 2px solid var(--ink, #0b0a08);
   display: flex;
   justify-content: flex-start;
