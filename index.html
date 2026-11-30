@@ -28,8 +28,13 @@ layout: default
 
   {% if featured.cover %}
   <figure class="sor-story-photo">
-    <img src="{{ featured.cover | relative_url }}"
-         alt="{{ featured.cover_alt | default: featured.title | escape }}">
+<img src="{{ featured.cover | relative_url }}"
+     alt="{{ featured.cover_alt | default: featured.title | escape }}"
+     {% if featured.cover_width and featured.cover_height %}
+     width="{{ featured.cover_width }}"
+     height="{{ featured.cover_height }}"
+     {% endif %}
+     fetchpriority="high">
 
     {% assign stamp_number = featured.dispatch_number | prepend: '0' | slice: -2, 2 %}
     <img class="sor-pelican-stamp"

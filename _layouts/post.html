@@ -15,7 +15,14 @@ layout: default
 
   {% if page.cover %}
   <figure class="sor-story-photo">
-    <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}" fetchpriority="high">
+    <img
+  src="{{ page.cover | relative_url }}"
+  alt="{{ page.cover_alt | default: page.title | escape }}"
+  {% if page.cover_width and page.cover_height %}
+  width="{{ page.cover_width }}"
+  height="{{ page.cover_height }}"
+  {% endif %}
+  fetchpriority="high">
     {% assign stamp_number = page.dispatch_number | prepend: '0' | slice: -2, 2 %}
     <img class="sor-pelican-stamp"
       src="{{ '/assets/branding/web/pelican_stamp_' | append: stamp_number | append: '.webp' | relative_url }}"

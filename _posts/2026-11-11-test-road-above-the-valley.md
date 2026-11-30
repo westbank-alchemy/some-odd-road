@@ -5,6 +5,8 @@ title: "The Road Above the Valley"
 country: "Peru (2026)"
 author: "Achée Solis"
 cover: "/assets/images/Valle_Interandino_Ancash.JPG"
+cover_width: 1920
+cover_height: 1440
 cover_alt: "Temporary placeholder photograph for test story"
 caption: "Temporary photograph for layout testing. To be replaced."
 summary: "From the ridge, the road looked like a thin line scratched into the side of the mountain."
