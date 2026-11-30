@@ -1,2 +1,9 @@
 _site/
 .jekyll-cache/
+
+# Keep unpublished stories out of the public repository
+_drafts/*
+!_drafts/story-template.md
+
+# Keep unpublished photographs out of the public repository
+assets/images/drafts/
