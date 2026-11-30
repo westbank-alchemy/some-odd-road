@@ -33,7 +33,10 @@ From the terrace I could see the church, an administrative building, and a clust
 <figure class="sor-inline-photo sor-inline-photo--right">
   <img src="{{ '/assets/images/bulgaria3.JPG' | relative_url }}"
        alt="Equestrian monument and historic buildings in Sofia, Bulgaria">
-  <figcaption>Monument to the Tsar Liberator, Sofia. <span style="font-size: 0.85em; color: #756F64;">© Achée Solis</span></figcaption>
+<figcaption>
+  Monument to the Tsar Liberator, Sofia.
+  <span style="font-size: 0.85em; color: #756F64;">© Achée Solis</span>
+</figcaption>
 </figure>
 
 The architectural history of a city is often presented as a sequence of clean replacements: one government falls, a monument is erected, a style gives way to the next. On the ground, the changes are untidier. A restored façade adjoins a patched storefront. A plaque explains a vanished building while a new advertisement covers part of the wall beside it. A tram passes a statue whose original audience could never have imagined the vehicle. The city does not replace one chapter with another. It stacks them, sometimes badly, and asks the inhabitants to make sense of the result.
