@@ -4,9 +4,9 @@ layout: post
 title: "The Market at Dawn"
 country: "Morocco (2024)"
 author: "Achée Solis"
-cover: "/assets/images/Old_medina_fes.jpg"
+cover: "/assets/images/web/hero_cat_hr.JPEG"
 cover_alt: "Temporary placeholder photograph for test story"
-caption: "Temporary photograph for layout testing. To be replaced."
+caption: "Spa day cat in medina | Moulay Idriss, Morocco (2024)"
 summary: "Before the shops opened, the market belonged to men pushing carts."
 test_entry: true
 ---
