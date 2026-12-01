@@ -7,3 +7,6 @@ _drafts/*
 
 # Keep unpublished photographs out of the public repository
 assets/images/drafts/
+
+# First story photographs — private until publication
+/assets/images/stories/001/

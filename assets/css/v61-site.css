@@ -560,8 +560,8 @@
 /* MODEL C — Inline story photographs */
 
 .sor-story .sor-inline-photo {
-  width: 48%;
-  max-width: 340px;
+  width: 32%;
+  max-width: 220px;
   padding: 0;
   margin-top: 0.5rem;
   margin-bottom: 1rem;
@@ -781,4 +781,96 @@
 .sor-story-title,
 .sor-story-author {
     font-size-adjust: from-font;
+}
+
+/* Hero photographs with permanently embedded pelican stamps */
+.sor-story-photo.sor-story-photo--stamped > img:first-of-type {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  filter: none;
+}
+
+/* NOTES AND FURTHER READINGS */
+
+.sor-notes {
+  clear: both;
+  margin-top: 2.5rem;
+}
+
+.sor-notes-heading {
+  font-family: var(--serif, Georgia, serif);
+  color: var(--blood, #8e1c14);
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 0.2rem;
+}
+
+.sor-story-body.prose.journal-prose .sor-notes-intro {
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0 0 1rem;
+}
+
+.sor-notes .sor-note {
+  position: relative;
+  padding-left: 0.85rem;
+  margin-bottom: 1.2rem;
+}
+
+.sor-notes .sor-note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 0.3rem;
+  height: 0.3rem;
+  background: var(--blood, #8e1c14);
+  border-radius: 50%;
+}
+
+.sor-story-body.prose.journal-prose .sor-note p {
+  line-height: 1.4;
+  margin: 0 0 0.4rem;
+}
+
+.sor-notes .sor-note-sources {
+  margin-left: 1.25rem;
+}
+
+.sor-story-body.prose.journal-prose .sor-note-sources p {
+  margin-bottom: 0.35rem;
+}
+
+/* Match Notes text size and line spacing */
+.sor-story-body.prose.journal-prose .sor-notes-intro,
+.sor-story-body.prose.journal-prose .sor-note p {
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+/* Hanging indents for Notes references */
+.sor-story-body.prose.journal-prose .sor-notes .sor-note-sources p {
+  padding-left: 1.25rem;
+  text-indent: -1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Subtle distinction between notes and references */
+.sor-story-body.prose.journal-prose .sor-notes .sor-note-sources p {
+  color: #625a50;
+}
+
+/* TEST — Bold notes, regular citations */
+.sor-story-body.prose.journal-prose .sor-notes .sor-note > p {
+  font-weight: 525;
+}
+
+.sor-story-body.prose.journal-prose .sor-notes .sor-note-sources p {
+  font-weight: 400;
+  color: var(--ink, #0b0a08);
 }

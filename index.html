@@ -22,12 +22,12 @@ layout: default
       <time datetime="{{ featured.date | date: '%Y-%m-%d' }}">
         {{ featured.date | date: '%-d %B %Y' }}
       </time>
-      <span>{{ featured.content | number_of_words }} words</span>
+    <span>{{ featured.content | split: '<section class="sor-notes">' | first | number_of_words }} words</span>
     </div>
   </header>
 
   {% if featured.cover %}
-  <figure class="sor-story-photo">
+  <figure class="sor-story-photo{% if featured.stamped_cover %} sor-story-photo--stamped{% endif %}">
 <img src="{{ featured.cover | relative_url }}"
      alt="{{ featured.cover_alt | default: featured.title | escape }}"
      {% if featured.cover_width and featured.cover_height %}
@@ -36,16 +36,21 @@ layout: default
      {% endif %}
      fetchpriority="high">
 
+    {% unless featured.stamped_cover %}
     {% assign stamp_number = featured.dispatch_number | prepend: '0' | slice: -2, 2 %}
     <img class="sor-pelican-stamp"
          src="{{ '/assets/branding/web/pelican_stamp_' | append: stamp_number | append: '.webp' | relative_url }}"
          alt="" aria-hidden="true">
+    {% endunless %}
 
-    {% if featured.caption %}
-      <figcaption>{{ featured.caption }}</figcaption>
-    {% endif %}
+{% if featured.caption %}
+  <figcaption>
+  {{ featured.caption | escape | replace: '|', '<span style="font-style: normal;">|</span>' }}
+    <span style="font-size: 0.85em; color: #756F64;">© Achée Solis</span>
+  </figcaption>
+{% endif %}
   </figure>
-  {% endif %}
+{% endif %}
 
   <div class="measure">
     <div class="prose journal-prose sor-story-body">

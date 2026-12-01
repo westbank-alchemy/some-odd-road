@@ -14,7 +14,7 @@ layout: default
   </header>
 
   {% if page.cover %}
-  <figure class="sor-story-photo">
+<figure class="sor-story-photo{% if page.stamped_cover %} sor-story-photo--stamped{% endif %}">
     <img
   src="{{ page.cover | relative_url }}"
   alt="{{ page.cover_alt | default: page.title | escape }}"
@@ -23,13 +23,15 @@ layout: default
   height="{{ page.cover_height }}"
   {% endif %}
   fetchpriority="high">
-    {% assign stamp_number = page.dispatch_number | prepend: '0' | slice: -2, 2 %}
-    <img class="sor-pelican-stamp"
-      src="{{ '/assets/branding/web/pelican_stamp_' | append: stamp_number | append: '.webp' | relative_url }}"
-      alt="" aria-hidden="true" fetchpriority="high">
+{% unless page.stamped_cover %}
+{% assign stamp_number = page.dispatch_number | prepend: '0' | slice: -2, 2 %}
+<img class="sor-pelican-stamp"
+  src="{{ '/assets/branding/web/pelican_stamp_' | append: stamp_number | append: '.webp' | relative_url }}"
+  alt="" aria-hidden="true" fetchpriority="high">
+{% endunless %}
     {% if page.caption %}
 <figcaption>
-  {{ page.caption }}
+{{ page.caption | escape | replace: '|', '<span style="font-style: normal;">|</span>' }}
   <span style="font-size: 0.85em; color: #756F64;">© Achée Solis</span>
 </figcaption>
 {% endif %}

@@ -303,6 +303,7 @@
 
 </style>
 {% assign excluded_url = include.exclude_url | default: page.url %}
+{% if site.posts.size > 1 %}
 <section class="sor-ledger-v62">
   <header class="sor-ledger-v62-head">
     <div class="sor-ledger-v62-labels">
@@ -363,7 +364,9 @@
         </a>
       </article>
       {% assign recent_count = recent_count | plus: 1 %}
-      {% endif %}
+       {% endif %}
     {% endfor %}
+
   </div>
 </section>
+{% endif %}
