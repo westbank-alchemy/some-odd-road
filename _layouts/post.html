@@ -9,7 +9,7 @@ layout: default
     <p class="sor-story-author">By {{ page.author | default: site.author | default: 'Author' | escape }}</p>
     <div class="sor-story-meta">
       <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time>
-      <span>{{ content | number_of_words }} words</span>
+      <span>{{ content | split: '<section class="sor-notes">' | first | number_of_words }} words</span>
     </div>
   </header>
 
