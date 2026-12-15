@@ -25,7 +25,7 @@ As we pulled onto Chiromo Road, almost every vehicle had these branches on them.
 
 “No, Odinga died.” 
 
-I had never heard this name before. Being from the Western world, if an ‘O’ begins a last name, you automatically think, *Irish*. This happened to me while listening to *The Sleepwalkers* audiobook when the narrator described the Obrenović dynasty that ruled most of 19th century Serbia until the 1903 regicide of Alexander I.
+I had never heard this name before. Being from the Western world, if an "O" begins a last name, you automatically think, *Irish*. This happened to me while listening to *The Sleepwalkers* audiobook when the narrator described the Obrenović dynasty that ruled most of 19th century Serbia until the 1903 regicide of Alexander I.
 
 O’Neill, O’brenović, O’dinga. They all must be Irish.
 
@@ -48,7 +48,7 @@ In Kenya, Odinga was a towering figure with a lineage in opposition politics tha
 
 Raila, the son, would later have a sizable following with ambitions to lead the country himself. But he could never secure an election victory for president in part because of tribal politics. While his advocacy for the have-nots of Kenya allowed him to build a coalition of support across tribes, a strong association with his own Luo community made him vulnerable to personal attacks during elections, especially those exploiting the Luo-Kikuyu rift. He ran for president five times and lost each one—1997, 2007, 2013, 2017, 2022. 
 
-Kenya has 40-something tribes—the count ranges from 42 to 47, depending on who you ask. I think to the uninitiated Westerner, being “part of a tribe” in Africa means someone wearing a *shuka* and sandals, hopping up and down with a spear in hand, dreaming about killing a lion. We can maybe blame some of this on colonial stereotypes, the performative nature and commercialization of Maasai culture, etc. But as far as I can tell, everyone from the banker in a business suit, to the cashier behind a register, to a mechanic, to the president, etc. is part of a tribal community in Kenya. Speaking of presidents, Barack Obama’s father was part of the Luo tribe. There’s that ‘O’ again. 
+Kenya has 40-something tribes—the count ranges from 42 to 47, depending on who you ask. I think to the uninitiated Westerner, being “part of a tribe” in Africa means someone wearing a *shuka* and sandals, hopping up and down with a spear in hand, dreaming about killing a lion. We can maybe blame some of this on colonial stereotypes, the performative nature and commercialization of Maasai culture, etc. But as far as I can tell, everyone from the banker in a business suit, to the cashier behind a register, to a mechanic, to the president, etc. is part of a tribal community in Kenya. Speaking of presidents, Barack Obama’s father was part of the Luo tribe. There’s that "O" again. 
 
 Odinga was sort of the Susan Lucci of Kenyan politics, always in the race but never the winner. Well, Lucci did eventually win, and so did Odinga, in a way. His supporters levied such fierce accusations of fraud after his controversial 2007 presidential election loss that the country erupted into violence. A little over 1,000 people died. A peace deal brokered by the African Union created an office of Prime Minister just for him the following year—a position dismantled once his term ended in 2013.
 
@@ -77,7 +77,7 @@ The third guy in our company rolled down his window and stuck a camera out of th
   </figcaption>
 </figure>
 
-Our DIY safari began the next day at the Nairobi National Park, within the capital’s city limits. There was something cinematic, almost post-apocalyptic about seeing the city skyline in the background of a natural reserve where giraffes, zebras, and other wild animals roamed freely. The Chinese rail line that cut through the park added to this aura. After our game drive, we left the national park and headed to Camp Carnelly's campground on Lake Naivasha where hippos fed on grass mere feet from our tents. 
+Our DIY safari began the next day at the Nairobi National Park, within the capital’s city limits. There was something cinematic, almost post-apocalyptic about seeing the city skyline in the background of a natural reserve where giraffes, zebras, and other wild animals roamed freely. The Chinese rail line that cut through the park added to this aura. After our game drive, we headed to Camp Carnelly's campground on Lake Naivasha where hippos fed on grass mere feet from our tents. 
 
 <figure class="sor-inline-photo sor-wrap-left">
   <img
@@ -213,7 +213,7 @@ It’s a shame when you only learn about such a consequential person because the
     </div>
 
     <div class="sor-vdem-block">
-      <p class="sor-vdem-heading"><strong>Varities of Democracy, Democracy Index Scores, Kenya</strong></p>
+      <p class="sor-vdem-heading"><strong>Varieties of Democracy, Democracy Index Scores, Kenya</strong></p>
   
 <table class="sor-vdem-table">
   <thead>
