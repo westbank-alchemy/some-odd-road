@@ -9,7 +9,7 @@ cover: "/assets/images/stories/002/hero-stamped.webp"
 cover_width: 1600
 cover_height: 979
 stamped_cover: true
-caption: "Collage of clippings from a paper I brought home"
+caption: "Collage of clippings from a Kenyan paper I brought home"
 hide_caption_copyright: true
 ---
 
@@ -21,17 +21,17 @@ Our rideshare driver had pulled into our Nairobi hotel compound in Riverside Par
 
 As we pulled onto Chiromo Road, almost every vehicle had these branches on them. Crowds gathered at every intersection we crossed, many holding branches intending to distribute them to cars and trucks in traffic. The sound of honking horns was a constant presence.
 
-“What’s going on?” we asked the driver. Religious festival? 
+“What’s going on?” we asked the driver. *Religious festival?* 
 
 “No, Odinga died.” 
 
-I had never heard this name before. Being from the Western world, if an ‘O’ begins a last name, you automatically think, Irish. This happened to me while listening to The Sleepwalkers audiobook when the narrator described the Obrenović dynasty that ruled most of 19th century Serbia until the 1903 regicide of Alexander I.
+I had never heard this name before. Being from the Western world, if an ‘O’ begins a last name, you automatically think, *Irish*. This happened to me while listening to *The Sleepwalkers* audiobook when the narrator described the Obrenović dynasty that ruled most of 19th century Serbia until the 1903 regicide of Alexander I.
 
 O’Neill, O’brenović, O’dinga. They all must be Irish.
 
 No, here in Kenya this was Raila Odinga. Someone I would only know because his heart happened to stop beating while I was there. As we drove, more and more people, mostly men, were walking on the highway, approaching moving vehicles with naked windshields, offering them branches in a way that suggested they had no other choice but to accept. 
 
-In Kenya, Odinga was a towering figure with a lineage in opposition politics that went back to the country’s independence. His father Jaramogi Oginga Odinga was the first vice president of Kenya in 1964 but later became persona non grata for his socialist views and opposition to President Jomo Kenyatta’s pro-Western, capitalist approach to post-colonial governance. After breaking from Kenyatta in 1966, he formed an opposition party, but the government banned it in 1969. 
+In Kenya, Odinga was a towering figure with a lineage in opposition politics that went back to the country’s independence. His father Jaramogi Oginga Odinga was the first vice president of Kenya in 1964 but later became *persona non grata* for his socialist views and opposition to President Jomo Kenyatta’s pro-Western, capitalist approach to post-colonial governance. After breaking from Kenyatta in 1966, he formed an opposition party, but the government banned it in 1969. 
 
 <figure class="sor-inline-photo sor-wrap-left">
   <img
@@ -48,7 +48,7 @@ In Kenya, Odinga was a towering figure with a lineage in opposition politics tha
 
 Raila, the son, would later have a sizable following with ambitions to lead the country himself. But he could never secure an election victory for president in part because of tribal politics. While his advocacy for the have-nots of Kenya allowed him to build a coalition of support across tribes, a strong association with his own Luo community made him vulnerable to personal attacks during elections, especially those exploiting the Luo-Kikuyu rift. He ran for president five times and lost each one—1997, 2007, 2013, 2017, 2022. 
 
-Kenya has 40-something tribes—the count ranges from 42 to 47, depending on who you ask. I think to the uninitiated Westerner, being “part of a tribe” in Africa means someone wearing a shuka and sandals, hopping up and down with a spear in hand, dreaming about killing a lion. We can maybe blame some of this on colonial stereotypes, the performative nature and commercialization of Maasai culture, etc. But as far as I can tell, everyone from the banker in a business suit, to the cashier behind a register, to a mechanic, to the president, etc. is part of a tribal community in Kenya. Speaking of presidents, Barack Obama’s father was part of the Luo tribe. There’s that ‘O’ again. 
+Kenya has 40-something tribes—the count ranges from 42 to 47, depending on who you ask. I think to the uninitiated Westerner, being “part of a tribe” in Africa means someone wearing a *shuka* and sandals, hopping up and down with a spear in hand, dreaming about killing a lion. We can maybe blame some of this on colonial stereotypes, the performative nature and commercialization of Maasai culture, etc. But as far as I can tell, everyone from the banker in a business suit, to the cashier behind a register, to a mechanic, to the president, etc. is part of a tribal community in Kenya. Speaking of presidents, Barack Obama’s father was part of the Luo tribe. There’s that ‘O’ again. 
 
 Odinga was sort of the Susan Lucci of Kenyan politics, always in the race but never the winner. Well, Lucci did eventually win, and so did Odinga, in a way. His supporters levied such fierce accusations of fraud after his controversial 2007 presidential election loss that the country erupted into violence. A little over 1,000 people died. A peace deal brokered by the African Union created an office of Prime Minister just for him the following year—a position dismantled once his term ended in 2013.
 
@@ -60,7 +60,7 @@ I would learn all of this later, but back on the highway in Nairobi I saw a slee
 
 After witnessing this encounter, I was convinced we needed to put some foliage on our Land Cruiser. I scouted bushes on side the road, making mental notes of which ones looked most like the branches being “offered” to motorists. My friend with experience in Kenya did not seem worried and didn’t think we needed them. 
 
-But why take a chance? Just do it. Convert now, repent later! 
+*But why take a chance? Just do it. Convert now, repent later!* 
 
 The third guy in our company rolled down his window and stuck a camera out of the truck to take pictures and film the crowds. Our driver protested, and the window came up. Good sense sometimes needs to be made common. We eventually arrived at Black Leopard 4x4, where we met a white guy working there. Born and raised in the country, he was a tribeless Kenyan. With the vehicle in our possession, we drove through Nairobi, branch free. My friend was right, not a problem. 
 
@@ -92,7 +92,7 @@ Our DIY safari began the next day at the Nairobi National Park, within the capit
   </figcaption>
 </figure>
 
-On our way to the lake, I had an impulse to buy a newspaper at a gas station. The Saturday Nation carried images of the state funeral in Nairobi's Nyayo Stadium that had happened the day before. Thousands attended, but a stampede trampled two people to death and injured several others. The day before that, the police shot three people dead at Odinga’s public viewing. 
+On our way to the lake, I had an impulse to buy a newspaper at a gas station. The *Saturday Nation* carried images of the state funeral in Nairobi's Nyayo Stadium that had happened the day before. Thousands attended, but a stampede trampled two people to death and injured several others. The day before that, the police shot three people dead at Odinga’s public viewing. 
 
 The images in the newspaper were striking. They captured the sorrow on mourners' faces, one man saluting Odinga in reverence. Others showed the military presence policing the crowds, large guns in tow. The day before we had seen armed soldiers in Nairobi walking on the highway barking orders at the crowds who had taken to the streets.
 
@@ -109,7 +109,7 @@ The images in the newspaper were striking. They captured the sorrow on mourners'
   </figcaption>
 </figure>
 
-One article solved the big mystery from the previous day. According to Jotham Ajiki, the Luo Council of Elders Organising Secretary, twigs, called yien, generally symbolize shields. When someone dies, the Luo display twigs to “sweep the shadow of death away and to protect the living from its lingering presence.” This expression of grief shows people are “walking with the spirit of the departed, acknowledging that though gone from this world, the person remains among us.” Ajiki called them twigs, but the greenery I saw around Nairobi was much bigger than what I would think of as a twig.
+One article solved the big mystery from the previous day. According to Jotham Ajiki, the Luo Council of Elders Organising Secretary, twigs, called *yien*, generally symbolize shields. When someone dies, the Luo display twigs to “sweep the shadow of death away and to protect the living from its lingering presence.” This expression of grief shows people are “walking with the spirit of the departed, acknowledging that though gone from this world, the person remains among us.” Ajiki called them twigs, but the greenery I saw around Nairobi was much bigger than what I would think of as a twig.
 
 Two weeks later, after returning from safari, the streets of Nairobi were normal again. But I was not. I had pilonidal disease, an early flight home, and a lingering disappointment after speaking to a friendly, well-dressed woman who ended up being a prostitute at Havana Bar on Woodvale Grove. Guess I can’t be surprised meeting her at a place that serves drinks called Leg Spreader, Climax, and Blowjob. 
 
