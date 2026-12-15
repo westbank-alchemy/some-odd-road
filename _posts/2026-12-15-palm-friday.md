@@ -77,7 +77,7 @@ The third guy in our company rolled down his window and stuck a camera out of th
   </figcaption>
 </figure>
 
-Our DIY safari began the next day at the Nairobi National Park, within the capital’s city limits. There was something cinematic, almost post-apocalyptic about seeing the city skyline in the background of a natural reserve where giraffes, zebras, and other wild animals roamed freely. The Chinese rail line that cut through the park added to this aura. After our game drive, we headed to Camp Carnelly's campground on Lake Naivasha where hippos fed on grass mere feet from our tents. 
+Our DIY safari began the next day at the Nairobi National Park, within the capital’s city limits. There was something cinematic, almost post-apocalyptic about seeing the city skyline in the background of a natural reserve where giraffes, zebras, and other wild animals roamed freely. The Chinese rail line that cut through the park added to this aura. After our game drive, we headed to Camp Carnelley's campground on Lake Naivasha where hippos fed on grass mere feet from our tents. 
 
 <figure class="sor-inline-photo sor-wrap-left">
   <img
@@ -246,7 +246,9 @@ It’s a shame when you only learn about such a consequential person because the
   </tbody>
 </table>
 
-      <p class="sor-vdem-footnote">Scores range from 0 to 1, with higher values indicating greater levels of democracy.</p>
+      
+<p class="sor-vdem-footnote">Scores range from 0 to 1, with higher values indicating greater levels of democracy. You should read more about these variables in the V-Dem codebook, but basically, electoral democracy (<em>v2x_polyarchy</em>) measures fundamentals like free and fair elections, opposition parties being able to compete, and basic political freedoms. Liberal democracy (<em>v2x_libdem</em>) includes all of this but goes further, measuring broader civil liberties, individual rights, the rule of law, and checks on government power.</p>
+
     </div>
 
     <div class="sor-note-sources">
