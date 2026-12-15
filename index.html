@@ -22,7 +22,12 @@ layout: default
       <time datetime="{{ featured.date | date: '%Y-%m-%d' }}">
         {{ featured.date | date: '%-d %B %Y' }}
       </time>
-    <span>{{ featured.content | split: '<section class="sor-notes">' | first | number_of_words }} words</span>
+    
+{% assign story_source = featured.content | split: '<section class="sor-notes">' | first %}
+{% assign chunks = story_source | split: '<figure' %}
+{% capture text_for_count %}{{ chunks | first }}{% for chunk in chunks offset:1 %}{{ chunk | split: '</figure>' | last }}{% endfor %}{% endcapture %}
+<span>{{ text_for_count | strip_html | number_of_words }} words</span>
+
     </div>
   </header>
 

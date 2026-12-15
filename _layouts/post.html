@@ -9,7 +9,12 @@ layout: default
     <p class="sor-story-author">By {{ page.author | default: site.author | default: 'Author' | escape }}</p>
     <div class="sor-story-meta">
       <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time>
-      <span>{{ content | split: '<section class="sor-notes">' | first | number_of_words }} words</span>
+      
+{% assign story_source = page.content | split: '<section class="sor-notes">' | first %}
+{% assign chunks = story_source | split: '<figure' %}
+{% capture text_for_count %}{{ chunks | first }}{% for chunk in chunks offset:1 %}{{ chunk | split: '</figure>' | last }}{% endfor %}{% endcapture %}
+<span>{{ text_for_count | strip_html | number_of_words }} words</span>
+
     </div>
   </header>
 
@@ -32,7 +37,9 @@ layout: default
     {% if page.caption %}
 <figcaption>
 {{ page.caption | escape | replace: '|', '<span style="font-style: normal;">|</span>' }}
+  {% unless page.hide_caption_copyright %}
   <span style="font-size: 0.85em; color: #756F64;">© Achée Solis</span>
+  {% endunless %}
 </figcaption>
 {% endif %}
   </figure>
