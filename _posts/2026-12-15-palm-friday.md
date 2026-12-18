@@ -6,6 +6,7 @@ author: "Achée Solis"
 date: 2026-12-15
 dispatch_number: 2
 cover: "/assets/images/stories/002/hero-stamped.webp"
+thumbnail: "/assets/images/stories/002/hero-thumbnail.webp"
 cover_width: 1600
 cover_height: 979
 stamped_cover: true
@@ -277,7 +278,7 @@ It’s a shame when you only learn about such a consequential person because the
   </div>
 
   <div class="sor-note">
-    <p>Authorities intended the Chinese railway to stretch from Kampala, Uganda all the way to Mombasa, Kenya. The British built a similar rail line between those cities which they completed in the early 20th century–see Val Kilmer in <em>The Ghost and the Darkness</em>, which I watched while in Kenya. The railway I saw at the national park was functional, but construction of the rest of the planned line was on pause when I was there. Apparently, China and Kenya are back in business, and there is now movement to complete it.</p>
+    <p>Authorities intended the Chinese railway to stretch from Kampala, Uganda all the way to Mombasa, Kenya. The British built a similar rail line between those cities which they completed in the early 20th century—see Val Kilmer in <em>The Ghost and the Darkness</em>, which I watched while in Kenya. The railway I saw at the national park was functional, but construction of the rest of the planned line was on pause when I was there. Apparently, China and Kenya are back in business, and there is now movement to complete it.</p>
 
     <div class="sor-note-sources">
       <p>Omondi, D. (2026, March 19). Chinese firm in fresh SGR deal raises questions. <em>Business Daily</em>.</p>
